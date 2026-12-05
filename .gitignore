@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+venv/
+.venv/
+voz_temp.mp3
+.env

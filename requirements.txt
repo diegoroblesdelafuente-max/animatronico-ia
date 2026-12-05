@@ -1,0 +1,7 @@
+groq
+edge-tts
+numpy
+pygame
+pyserial
+SpeechRecognition
+PyAudio
